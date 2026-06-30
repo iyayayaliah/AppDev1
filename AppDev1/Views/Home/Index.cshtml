@@ -1,0 +1,40 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="jumbotron text-center p-5 rounded my-4" style="background-color: #DA70D6;">
+    <h1 class="display-4">Welcome to DiyaRY</h1>
+    <p class="lead">Where we can write and tell our stories.</p>
+</div>
+
+<div class="container my-5"> 
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Brief Introduction</h5>
+                    <p class="card-text">DiyaRY is an online platform that provides a safe space for you to tell your daily stories.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 mb-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Sign-in\Login</h5>
+                    <form onsubmit="event.preventDefault(); alert('Form submitted successfully (Front-end only demo)!');">
+                        <div class="mb-3">
+                            <label for="userName" class="form-label">Username</label>
+                            <input type="text" class="form-control" id="userName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="userEmail" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="userEmail" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Save</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
